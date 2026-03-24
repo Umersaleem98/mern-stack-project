@@ -1,0 +1,45 @@
+[{
+  "_id": {
+    "$oid": "69c05d4aab1626963e03b843"
+  },
+  "name": "Umer",
+  "email": "umer@test.com",
+  "address": "Multan",
+  "createdAt": {
+    "$date": "2026-03-22T21:21:14.590Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-24T19:40:39.629Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c2dc933e7560220ba5dd2a"
+  },
+  "name": "Ali Khan",
+  "email": "ali.khan@test.com",
+  "address": "Lahore",
+  "createdAt": {
+    "$date": "2026-03-24T18:48:51.405Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-24T18:48:51.405Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c2dc9d3e7560220ba5dd2d"
+  },
+  "name": "Ayesha Malik",
+  "email": "ayesha@test.com",
+  "address": "Islamabad",
+  "createdAt": {
+    "$date": "2026-03-24T18:49:01.640Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-24T18:49:01.640Z"
+  },
+  "__v": 0
+}]
